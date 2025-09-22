@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使用說明 - Apple 健康睡眠血氧分析</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1, h2 { color: #2563eb; }
+        .warning { 
+            background: #fef3c7; 
+            border: 1px solid #f59e0b; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin: 20px 0;
+        }
+        .step { 
+            background: #f8fafc; 
+            border-left: 4px solid #3b82f6; 
+            padding: 15px; 
+            margin: 10px 0;
+        }
+        code { 
+            background: #e2e8f0; 
+            padding: 2px 6px; 
+            border-radius: 4px; 
+            font-family: 'SF Mono', Monaco, monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>🩺 Apple 健康睡眠血氧分析 - 使用說明</h1>
+
+    <div class="warning">
+        <strong>⚠️ 重要提醒</strong><br>
+        本工具僅供個人健康管理參考，不構成醫療診斷或建議。如有健康疑慮，請諮詢專業醫師。
+    </div>
+
+    <h2>📱 如何匯出 Apple 健康資料</h2>
+    
+    <div class="step">
+        <strong>步驟 1：</strong> 在 iPhone 上開啟「健康」App
+    </div>
+    
+    <div class="step">
+        <strong>步驟 2：</strong> 點擊右上角的個人頭像
+    </div>
+    
+    <div class="step">
+        <strong>步驟 3：</strong> 選擇「隱私權與安全性」→「匯出所有健康資料」
+    </div>
+    
+    <div class="step">
+        <strong>步驟 4：</strong> 等待處理完成後，選擇分享方式（建議使用 AirDrop 或儲存到檔案）
+    </div>
+    
+    <div class="step">
+        <strong>步驟 5：</strong> 將 <code>Apple_Health.zip</code> 檔案傳輸到電腦
+    </div>
+
+    <h2>💻 如何使用本工具</h2>
+    
+    <div class="step">
+        <strong>步驟 1：</strong> 將 <code>Apple_Health.zip</code> 檔案拖曳到上傳區域，或點擊選擇檔案
+    </div>
+    
+    <div class="step">
+        <strong>步驟 2：</strong> 等待檔案解析完成（通常需要數秒到數分鐘）
+    </div>
+    
+    <div class="step">
+        <strong>步驟 3：</strong> 查看分析結果，包括：
+        <ul>
+            <li>血氧變化圖表</li>
+            <li>睡眠階段分析</li>
+            <li>ODI 指數計算</li>
+            <li>風險評估</li>
+        </ul>
+    </div>
+
+    <h2>📊 指標說明</h2>
+    
+    <h3>血氧飽和度 (SpO₂)</h3>
+    <ul>
+        <li><strong>95-100%：</strong>正常範圍</li>
+        <li><strong>90-94%：</strong>需要留意</li>
+        <li><strong>&lt;90%：</strong>警示範圍</li>
+    </ul>
+
+    <h3>ODI 指數（Oxygen Desaturation Index）</h3>
+    <ul>
+        <li><strong>&lt;5 次/小時：</strong>低風險</li>
+        <li><strong>5-15 次/小時：</strong>可能輕度</li>
+        <li><strong>15-30 次/小時：</strong>可能中度</li>
+        <li><strong>&gt;30 次/小時：</strong>可能重度</li>
+    </ul>
+
+    <h2>🔒 隱私保護</h2>
+    
+    <ul>
+        <li>✅ 所有資料處理都在您的瀏覽器中進行</li>
+        <li>✅ 不會上傳任何資料到伺服器</li>
+        <li>✅ 不會儲存您的個人資料</li>
+        <li>✅ 可完全離線使用</li>
+    </ul>
+
+    <h2>⚠️ 限制與注意事項</h2>
+    
+    <ul>
+        <li>Apple Watch 的血氧測量為間歇性，非連續監測</li>
+        <li>測量準確度可能受到手腕位置、皮膚狀況等因素影響</li>
+        <li>本工具的分析結果僅供參考，不能取代專業醫療檢查</li>
+        <li>如果懷疑有睡眠呼吸中止症，請尋求專業醫療協助</li>
+    </ul>
+
+    <h2>🛠️ 技術支援</h2>
+    
+    <h3>支援的檔案格式</h3>
+    <ul>
+        <li><code>Apple_Health.zip</code> - 完整的健康資料匯出（支援多國語言版本）</li>
+        <li><code>export.xml</code> - 解壓縮後的 XML 檔案（英文版）</li>
+        <li><code>輸出.xml</code> - 繁體中文版本的匯出檔案</li>
+        <li><code>导出.xml</code> - 簡體中文版本的匯出檔案</li>
+        <li><code>エクスポート.xml</code> - 日文版本的匯出檔案</li>
+        <li><code>내보내기.xml</code> - 韓文版本的匯出檔案</li>
+        <li><code>*.csv</code> - CSV 格式的健康資料（部分支援）</li>
+    </ul>
+
+    <h3>系統需求</h3>
+    <ul>
+        <li>現代瀏覽器（Chrome 90+、Safari 14+、Firefox 88+）</li>
+        <li>至少 4GB 可用記憶體（處理大型檔案時）</li>
+        <li>建議 8GB+ 記憶體（處理 >1GB 檔案時）</li>
+        <li>JavaScript 必須啟用</li>
+        <li>最大檔案大小：2GB</li>
+    </ul>
+
+    <h3>常見問題</h3>
+    
+    <p><strong>Q: 為什麼找不到血氧資料？</strong><br>
+    A: 請確認您的 Apple Watch 有開啟血氧測量功能，且有實際的測量記錄。</p>
+    
+    <p><strong>Q: 處理檔案時出現錯誤怎麼辦？</strong><br>
+    A: 請確認檔案格式正確，檔案大小不超過 2GB，並嘗試重新整理頁面。對於大型檔案，請確保有足夠的記憶體。</p>
+    
+    <p><strong>Q: 可以分析多天的資料嗎？</strong><br>
+    A: 可以，工具會自動分析匯出檔案中的所有血氧和睡眠資料。</p>
+
+    <p><strong>Q: 我的 Apple Health 匯出檔案是其他語言，可以使用嗎？</strong><br>
+    A: 可以！本工具支援多國語言的 Apple Health 匯出檔案，包括中文、日文、韓文等版本。</p>
+
+    <p><strong>Q: 大型檔案處理很慢怎麼辦？</strong><br>
+    A: 大型檔案（>1GB）需要更多處理時間和記憶體。請耐心等候，確保瀏覽器有足夠記憶體，避免同時開啟過多分頁。</p>
+
+    <hr style="margin: 40px 0;">
+    
+    <p style="text-align: center; color: #6b7280; font-size: 14px;">
+        Apple 健康睡眠血氧分析工具 v1.0.0<br>
+        完全離線運行，保護您的隱私
+    </p>
+</body>
+</html>

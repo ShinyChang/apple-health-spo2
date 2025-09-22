@@ -1,16 +1,50 @@
 ---
-
+import '../styles/globals.css'
+import AppIsland from '../components/AppIsland.tsx'
+import HeaderIsland from '../components/HeaderIsland.tsx'
+import HeroIsland from '../components/HeroIsland.tsx'
+import FooterIsland from '../components/FooterIsland.tsx'
 ---
 
-<html lang="en">
+<html lang="zh-TW">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<meta name="description" content="Apple Health Sleep SpO₂ Analyzer - Offline tool for analyzing sleep oxygen saturation data" />
+		<meta name="keywords" content="Apple Health, SpO2, Sleep Analysis, Offline, Privacy, 血氧, 睡眠分析, 離線, 隱私" />
+		<title>Apple Health Sleep SpO₂ Analyzer</title>
+
+		<!-- PWA Meta Tags -->
+		<meta name="theme-color" content="#3b82f6" />
+		<meta name="mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+		<meta name="apple-mobile-web-app-title" content="SpO₂ Analyzer" />
+
+		<!-- Security Headers -->
+		<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self';" />
 	</head>
-	<body>
-		<h1>Astro</h1>
+	<body class="min-h-screen bg-background font-sans antialiased">
+		<div class="relative flex min-h-screen flex-col">
+			<!-- Header (React island with i18n and language toggle) -->
+			<HeaderIsland client:load />
+
+			<!-- Main Content -->
+			<main class="flex-1">
+				<div class="container mx-auto py-6 space-y-8">
+					<!-- Hero Section -->
+					<HeroIsland client:load />
+
+					<!-- Main App Island -->
+					<AppIsland client:load />
+				</div>
+			</main>
+
+			<!-- Footer -->
+			<FooterIsland client:load />
+		</div>
+
+
 	</body>
 </html>
